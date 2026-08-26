@@ -1,0 +1,157 @@
+three_letter_codes = """
+GBI
+PAB
+PPU
+TCA
+LLA
+PST
+PRE
+PAU (AUSTRIAN PINE)
+PSY
+PBA
+PVI
+PEC
+TDI
+TOC
+JVI
+MAC
+MTR
+LTU
+ATR
+SAL
+POC
+POR
+LST
+HVI
+UAM
+URU
+UTH
+UAL
+UPU
+UPA
+CLA
+COC
+MPO
+MAL
+MRU
+JCI
+JNI
+CIL
+CCO
+CSH (SHELLBARK-HICKORY)
+CTO
+COV
+CRE (RED-HICKORY)
+CGL
+CPA
+CTE
+FGR
+CDE
+QAL
+QSE
+QLY
+QMA
+QBI
+QMI
+QPR
+QMU
+QIM
+QBL (BLACK-JACK OAK)
+QPA
+QFA
+QVE
+QRU
+QPI (PIN OAK)
+QSH
+QEL
+QCO
+OVI
+CCA
+BAL
+BNI
+BPA
+AIN
+AGL
+TAM
+PAL
+PGR
+PTR
+PHE
+PLO (LOMBARDY POPLAR)
+PDE
+SAM
+SNI
+SWH (WHITE WILLOW)
+SFR
+SBA
+SDI
+OAR
+DVI
+PSE
+PPE
+PAM
+PHO
+PNI
+PCO
+PIO
+CCR
+CVI
+CPU
+CMO
+AAR
+ALA
+AJU
+CBU (REDBUD)
+GTR
+GAQ
+GDI
+CLU
+RPS
+EUM
+CAL
+CFL
+NSY
+EAT
+IDE
+RCA
+RBU (COMMON BUCKTHORN)
+KPA
+AHI
+AOH (OHIO-BUCKEYE)
+AFL
+APL
+ASA
+ANI
+ASI (SILVER MAPLE)
+ANE
+RGL
+RTY
+RCO
+TVE
+AAL
+PWA (COMMON HOP-TREE; WAFER-ASH)
+ASP
+FAC
+FAM
+FBI
+FPE
+FLA
+FPR
+FNI
+FQU
+PTO
+CSP
+CBI
+VLE
+VRU
+VPR
+"""
+
+codes = [code[:3] for code in three_letter_codes.splitlines()]
+ucodes = set(codes)
+seen = set()
+for code in codes:
+    if code in seen:
+        print(f"Duplicate code: {code}")
+    else:
+        seen.add(code)
